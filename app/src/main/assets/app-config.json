@@ -1,0 +1,11 @@
+{
+    "app_name": "Prince College",
+    "package_name": "com.ecole.princecollege",
+    "website_url": "https://princecollege.free.nf",
+    "theme_color": "#2563EB",
+    "fullscreen": false,
+    "allow_cleartext": false,
+    "logo": "logo.png",
+    "created_at": "2026-12-18T08:10:35+00:00",
+    "build_target": "android-webview"
+}
